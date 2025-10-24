@@ -1,0 +1,19 @@
+# Tạo file .gitignore
+echo "# XAMPP
+.vscode/
+*.log
+
+# Environment
+includes/config.php
+
+# Uploads
+bài2/uploads/*
+!bài2/uploads/.htaccess
+bài2/temp/*
+
+# Composer
+vendor/composer/
+
+# OS
+.DS_Store
+Thumbs.db" > .gitignore

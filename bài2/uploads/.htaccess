@@ -1,0 +1,7 @@
+# Ngăn chặn truy cập trực tiếp vào thư mục uploads
+Deny from all
+
+# Cho phép truy cập file .htaccess
+<Files ".htaccess">
+    Allow from all
+</Files>
